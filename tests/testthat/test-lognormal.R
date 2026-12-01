@@ -37,3 +37,9 @@ test_that("summary functions return correct output for fixed lognormal distribut
   expect_equal(sd(dist), 1.08, tolerance = 0.01)
   expect_equal(max(dist), 19L)
 })
+
+test_that("discretise() does not message for uncertain parameters", {
+  x <- LogNormal(meanlog = Normal(1.6, 0.1), sdlog = 0.5, max = 14)
+  expect_no_message(y <- discretise(x, strict = FALSE))
+  expect_true(has_uncertainty(y))
+})
