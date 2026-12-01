@@ -1,3 +1,9 @@
+# distspec (development version)
+
+## Bug fixes
+
+- `discretise()` no longer prints a message about `sd()` for a distribution with uncertain parameters.
+
 # distspec 0.3.1
 
 ## Deprecations

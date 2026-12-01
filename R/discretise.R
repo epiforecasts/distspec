@@ -171,7 +171,7 @@ discretise.dist_spec <- function(x, strict = TRUE, remove_trailing_zeros = TRUE,
   if (get_distribution(x) == "nonparametric") {
     return(x)
   }
-  if (!is.na(sd(x)) && is_constrained(x)) {
+  if (!has_uncertainty(x) && is_constrained(x)) {
     cdf_max <- attr(x, "cdf_max") %||% 1
     dist_max <- attr(x, "max") %||% Inf
     y <- new_single_dist_spec(
