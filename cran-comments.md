@@ -4,7 +4,7 @@
 
 ## Submission timing
 
-This update follows 0.3.1 by four weeks. It fixes `discretise()`, which showed users a wrong message whenever it was given a distribution with uncertain parameters.
+This update follows 0.3.1 by four weeks. It fixes `discretise()`, which showed users a wrong message when it was given a distribution with uncertain parameters.
 
 ## Reverse dependencies
 
