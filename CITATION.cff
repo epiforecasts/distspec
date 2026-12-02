@@ -8,7 +8,7 @@ message: 'To cite package "distspec" in publications use:'
 type: software
 license: MIT
 title: 'distspec: Probability Distributions with Certain or Uncertain Parameters'
-version: 0.3.1
+version: 0.3.2
 doi: 10.32614/CRAN.package.distspec
 abstract: Represents probability distributions with fixed or potentially uncertain
   parameters, with tools to discretise, convolve, sample from and summarise them.
@@ -49,8 +49,7 @@ references:
   doi: 10.32614/R.manuals
   version: '>= 3.5.0'
 - type: software
-  title: cli
-  abstract: 'cli: Helpers for Developing Command Line Interfaces'
+  title: 'cli: Helpers for Developing Command Line Interfaces'
   notes: Imports
   url: https://cli.r-lib.org
   repository: https://CRAN.R-project.org/package=cli
@@ -61,8 +60,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.cli
 - type: software
-  title: lifecycle
-  abstract: 'lifecycle: Manage the Life Cycle of your Package Functions'
+  title: 'lifecycle: Manage the Life Cycle of your Package Functions'
   notes: Imports
   url: https://lifecycle.r-lib.org/
   repository: https://CRAN.R-project.org/package=lifecycle
@@ -77,8 +75,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.lifecycle
 - type: software
-  title: methods
-  abstract: 'R: A Language and Environment for Statistical Computing'
+  title: 'R: A Language and Environment for Statistical Computing'
   notes: Imports
   authors:
   - name: R Core Team
@@ -90,8 +87,7 @@ references:
   year: '2026'
   doi: 10.32614/R.manuals
 - type: software
-  title: primarycensored
-  abstract: 'primarycensored: Primary Event Censored Distributions'
+  title: 'primarycensored: Primary Event Censored Distributions'
   notes: Imports
   url: https://primarycensored.epinowcast.org
   repository: https://CRAN.R-project.org/package=primarycensored
@@ -123,8 +119,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.primarycensored
 - type: software
-  title: rlang
-  abstract: 'rlang: Functions for Base Types and Core R and ''Tidyverse'' Features'
+  title: 'rlang: Functions for Base Types and Core R and ''Tidyverse'' Features'
   notes: Imports
   url: https://rlang.r-lib.org
   repository: https://CRAN.R-project.org/package=rlang
@@ -138,21 +133,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.rlang
 - type: software
-  title: stats
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-    website: https://ror.org/02zz1nj61
-  institution:
-    name: R Foundation for Statistical Computing
-    website: https://ror.org/05qewa988
-    address: Vienna, Austria
-  year: '2026'
-  doi: 10.32614/R.manuals
-- type: software
-  title: truncnorm
-  abstract: 'truncnorm: Truncated Normal Distribution'
+  title: 'truncnorm: Truncated Normal Distribution'
   notes: Imports
   url: https://github.com/olafmersmann/truncnorm
   repository: https://CRAN.R-project.org/package=truncnorm
@@ -166,24 +147,10 @@ references:
     given-names: Detlef
   - family-names: Bornkamp
     given-names: Björn
-  year: '2026'
+  year: '2023'
   doi: 10.32614/CRAN.package.truncnorm
 - type: software
-  title: utils
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-    website: https://ror.org/02zz1nj61
-  institution:
-    name: R Foundation for Statistical Computing
-    website: https://ror.org/05qewa988
-    address: Vienna, Austria
-  year: '2026'
-  doi: 10.32614/R.manuals
-- type: software
-  title: covr
-  abstract: 'covr: Test Coverage for Packages'
+  title: 'covr: Test Coverage for Packages'
   notes: Suggests
   url: https://covr.r-lib.org
   repository: https://CRAN.R-project.org/package=covr
@@ -194,8 +161,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.covr
 - type: software
-  title: ggplot2
-  abstract: 'ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics'
+  title: 'ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics'
   notes: Suggests
   url: https://ggplot2.tidyverse.org
   repository: https://CRAN.R-project.org/package=ggplot2
@@ -234,8 +200,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.ggplot2
 - type: software
-  title: knitr
-  abstract: 'knitr: A General-Purpose Package for Dynamic Report Generation in R'
+  title: 'knitr: A General-Purpose Package for Dynamic Report Generation in R'
   notes: Suggests
   url: https://yihui.org/knitr/
   repository: https://CRAN.R-project.org/package=knitr
@@ -247,8 +212,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.knitr
 - type: software
-  title: rmarkdown
-  abstract: 'rmarkdown: Dynamic Documents for R'
+  title: 'rmarkdown: Dynamic Documents for R'
   notes: Suggests
   url: https://pkgs.rstudio.com/rmarkdown/
   repository: https://CRAN.R-project.org/package=rmarkdown
@@ -291,8 +255,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.rmarkdown
 - type: software
-  title: spelling
-  abstract: 'spelling: Tools for Spell Checking in R'
+  title: 'spelling: Tools for Spell Checking in R'
   notes: Suggests
   url: https://ropensci.r-universe.dev/spelling
   repository: https://CRAN.R-project.org/package=spelling
@@ -304,11 +267,10 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.hester@rstudio.com
-  year: '2026'
+  year: '2025'
   doi: 10.32614/CRAN.package.spelling
 - type: software
-  title: testthat
-  abstract: 'testthat: Unit Testing for R'
+  title: 'testthat: Unit Testing for R'
   notes: Suggests
   url: https://testthat.r-lib.org
   repository: https://CRAN.R-project.org/package=testthat
