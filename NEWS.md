@@ -1,4 +1,4 @@
-# distspec (development version)
+# distspec 0.3.2
 
 ## Bug fixes
 
