@@ -4,7 +4,7 @@
 
 ## Submission timing
 
-This update follows 0.3.1 by four weeks. It fixes a spurious message. `discretise()` checked for uncertain parameters by calling `sd()`. For such a distribution `sd()` prints a message telling the user to resolve the uncertainty with `fix_parameters()`. Any package that discretises a distribution with uncertain parameters therefore shows its users this message, about a function they did not call.
+This update follows 0.3.1 by four weeks. It fixes a spurious message. `discretise()` checked for uncertain parameters by calling `sd()`. For such a distribution `sd()` prints a message telling the user to resolve the uncertainty with `fix_parameters()`. Every call of `discretise()` on a distribution with uncertain parameters, whether made directly or by another package, therefore printed this message about a function the user did not call.
 
 ## Reverse dependencies
 
